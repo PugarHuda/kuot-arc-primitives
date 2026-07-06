@@ -1,0 +1,13 @@
+{
+  "name": "kuot-arc-primitives",
+  "version": "0.1.0",
+  "description": "Reusable payment/attribution primitives for Arc — pay many, pay upstream, pay on proof, pay the un-onboarded.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": ["arc", "circle", "x402", "usdc", "payments", "royalties", "attribution"],
+  "dependencies": {
+    "viem": "^2.21.0",
+    "@circle-fin/x402-batching": "^3.2.0",
+    "@circle-fin/developer-controlled-wallets": "^10.6.0"
+  }
+}
